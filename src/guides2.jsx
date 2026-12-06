@@ -1,7 +1,7 @@
 import { Head } from 'vite-react-ssg'
 import { Link } from 'react-router-dom'
 
-const DATE = '2026-12-02'
+const DATE = '2026-12-06'
 
 // [[link text|/path/]] becomes an internal link
 const rich = t => t.split(/(\[\[.+?\|.+?\]\])/g).map((p, i) => {
