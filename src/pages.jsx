@@ -5,6 +5,7 @@ import { toC, fmt, allocate, settle, lim, clamp } from "./lib.js";
 import { Privacy, Terms, About, Contact } from "./legal.jsx";
 import { RentGuide } from "./guides.jsx";
 import { BillGuide } from "./billguide.jsx";
+import { MORE_GUIDES, ArticleGuide, GuidesHub } from "./guides2.jsx";
 import Consent from "./Consent.jsx";
 
 const GA_ID = "G-DERBPEP89J"; // your Measurement ID
@@ -199,6 +200,7 @@ function Layout() {
               <Link to="/how-to-split-a-restaurant-bill/">
                 How to Split a Restaurant Bill
               </Link>
+              <Link to="/guides/">All Guides</Link>
             </div>
             <div className="ft-links">
               <h3>Legal & Contact</h3>
@@ -990,6 +992,11 @@ export const routes = [
         path: "how-to-split-a-restaurant-bill",
         element: <BillGuide site={SITE} brand={BRAND} />,
       },
+      ...MORE_GUIDES.map((g) => ({
+        path: g.slug,
+        element: <ArticleGuide site={SITE} brand={BRAND} guide={g} />,
+      })),
+      { path: "guides", element: <GuidesHub site={SITE} brand={BRAND} /> },
     ],
   },
 ];
