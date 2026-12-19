@@ -1,4 +1,3 @@
-// Four more guides. Link syntax: [[link text|/path/]]
 export const EXTRA_GUIDES = [
   {
     slug: 'how-to-prorate-rent-when-a-roommate-moves',

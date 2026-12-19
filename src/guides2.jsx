@@ -1,5 +1,7 @@
 import { Head } from 'vite-react-ssg'
 import { Link } from 'react-router-dom'
+import { EXTRA_GUIDES } from './guides3.jsx'
+
 
 const DATE = '2026-12-06'
 
@@ -92,6 +94,8 @@ export const MORE_GUIDES = [
     ]
   }
 ]
+
+MORE_GUIDES.push(...EXTRA_GUIDES)
 
 export const ALL_GUIDES = [
   { slug: 'how-to-split-rent-fairly', h1: 'How to Split Rent Fairly Between Roommates', blurb: 'Equal, by room size, by income, or a mix, with worked examples.' },
